@@ -11,7 +11,7 @@ import json
 import re
 
 # ---------------- GROQ ----------------
-os.environ["GROQ_API_KEY"] = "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"
+os.environ["GROQ_API_KEY"] = ""
 llm = ChatGroq(model="llama-3.1-8b-instant")
 
 # ---------------- FASTAPI ----------------
